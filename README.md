@@ -1,4 +1,4 @@
-# Crime-Analysis-and-Records-Management-System.# Crime Analysis and Records Management System
+# Crime Analysis and Records Management System
 
 A web-based system that replaces paper police registers. Citizens file complaints online, police track cases, and admins monitor every station.
 
