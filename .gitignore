@@ -1,0 +1,24 @@
+# Virtual Environment
+venv/
+venv_library/
+env/
+
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+db.sqlite3
+*.sqlite3
+
+# Sensitive files
+.env
+.env.*
+crime_analysis/emailsetting.py
+
+# System files
+.DS_Store
+Thumbs.db
